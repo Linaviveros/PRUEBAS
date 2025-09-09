@@ -11,6 +11,13 @@ const items: SidebarItem[] = [
   { label: "Responsive Layouts", route: "/layouts" },
   { label: "Text-to-Speech", route: "/tts" },
   { label: "Figuras Geometricas", route: "/three_2" },
+
+  // === Ejercicios ===
+  { label: "Tabla de Multiplicar", route: "/multiplicar" },
+  { label: "Conversor °C→°F", route: "/conversor" },
+  { label: "Validador Password", route: "/password" },
+  { label: "Contador con Storage", route: "/contador" },
+  { label: "To-Do List", route: "/tareas" },
 ];
 
 export default function Sidebar() {
